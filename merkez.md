@@ -1,5 +1,7 @@
 Merkezde bulunan uygulamalar, biraz php, biraz python-flask ile yazilacak.
 
+* [Kurulum](merkez-kurulum)
+
 Merkezde bulunan uygulama, github sunucusundan gelen push islemi verisi ile calisacaktir. Github sunucusundan, JSON formatinda push islemi detay bilgisi gelmektedir. Bu bilgi, txt formatinda dosya olarak kaydedilmektedir.
 Python-flask ile, gelen veri incelenip, degismis ve derlenmesi gereken paketler saptanir ve gonullulerin ulasacagi derleme kuyruguna eklenir.
 
