@@ -13,5 +13,7 @@ Parcalar:
 * [Merkez Kuyruk Yoneticisi](merkez)
   * [Merkez Kurulumu] (merkez-kurulum)
     * [Flask, SQLAlchemy] (merkez-flask)
+    * [Veritabani, Postgresql] (merkez-postgresql)
+    * [Apache, php] (merkez-apache-php)
 * [Gönullulerde calisacak uygulama](gonullu)
 
