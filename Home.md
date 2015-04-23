@@ -11,5 +11,7 @@ islemini gerceklestirecek. Uretilen dosya, merkeze, ya da paketlerin bulundugu b
 Parcalar:
 
 * [Merkez Kuyruk Yoneticisi](merkez)
+  * [Merkez Kurulumu] (merkez-kurulum)
+    * [Flask, SQLAlchemy] (merkez-flask)
 * [Gönullulerde calisacak uygulama](gonullu)
 
